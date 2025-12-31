@@ -1,0 +1,460 @@
+{
+    "en": {
+        "navbar": {
+            "home": "Home",
+            "about": "About",
+            "services": "Services",
+            "portfolio": "Portfolio",
+            "whyUs": "Why Us",
+            "contact": "Get Started",
+            "available": "Available for Projects"
+        },
+        "hero": {
+            "badge": "Redefining Digital Ecosystems",
+            "title_1": "Engineering",
+            "title_accent": "Transformative",
+            "title_2": "Digital Experiences",
+            "description": "We are a boutique technology agency specialized in building high-performance applications that bridge the gap between human intuition and technical excellence.",
+            "cta_primary": "Start a Collaboration",
+            "cta_secondary": "View Portfolio",
+            "clients_trust": "Trusted by Industry Innovators"
+        },
+        "logowall": {
+            "title": "Empowering the World's Leading Innovators"
+        },
+        "about": {
+            "badge": "Our Narrative",
+            "title": "Bridging the Gap Between Vision and Digital Reality",
+            "description": "PT NusaTech Solusi Digital is more than a technology provider. We are a strategic partner committed to engineering high-caliber digital experiences that empower businesses to lead in a rapidly evolving marketplace.",
+            "points": [
+                "Scalable Architecture Design",
+                "Human-Centric UI/UX Philosophy",
+                "Enterprise Security Integration"
+            ]
+        },
+        "stats": {
+            "projects": "Successful Projects",
+            "clients": "Global Clients",
+            "engineers": "Expert Engineers",
+            "experience": "Years of Tech Innovation"
+        },
+        "portfolio": {
+            "badge": "Featured Work",
+            "title": "Crafting Digital",
+            "title_accent": "Masterpieces",
+            "description": "Explore our latest collaborations where strategy meets world-class engineering.",
+            "cta": "View All Projects",
+            "case_study": "View Case Study",
+            "projects": [
+                {
+                    "title": "Vortex - Fintech Revolution",
+                    "desc": "A high-performance digital banking experience with advanced analytics and seamless transaction protocols."
+                },
+                {
+                    "title": "Aurum - Luxury E-Commerce",
+                    "desc": "An immersive digital storefront for high-end fashion, focused on minimalist aesthetics and rapid performance."
+                },
+                {
+                    "title": "Nexus - Enterprise SaaS",
+                    "desc": "Real-time analytics engine for enterprise-level resource management and operational transparency."
+                }
+            ]
+        },
+        "process": {
+            "badge": "Our Methodology",
+            "title": "Engineering Success through",
+            "title_accent": "Intentional Design",
+            "steps": [
+                {
+                    "title": "Discovery & Strategy",
+                    "desc": "We dive deep into your business goals, user needs, and market landscape to build a bulletproof product roadmap."
+                },
+                {
+                    "title": "Prototyping & Design",
+                    "desc": "Our designers craft intentional, human-centric interfaces that balance breathtaking aesthetics with seamless utility."
+                },
+                {
+                    "title": "Agile Development",
+                    "desc": "Engineering high-performance applications with clean, scalable code and continuous integration protocols."
+                },
+                {
+                    "title": "Launch & Scale",
+                    "desc": "Deploying your solution to the world while providing the operational support needed for long-term growth."
+                }
+            ]
+        },
+        "services": {
+            "badge": "High-Caliber Services",
+            "title": "Specialized in Modern",
+            "title_accent": "Digital Scaling",
+            "items": [
+                {
+                    "title": "Bespoke Web Systems",
+                    "desc": "Architecting high-scale web platforms using Next.js and Microservices."
+                },
+                {
+                    "title": "Native Mobile Apps",
+                    "desc": "High-performance iOS and Android experiences built with React Native."
+                },
+                {
+                    "title": "UI/UX Strategy",
+                    "desc": "Data-driven design systems focused on user retention and conversion."
+                },
+                {
+                    "title": "DevOps & Cloud",
+                    "desc": "Robust cloud infrastructure on AWS for seamless global scaling."
+                },
+                {
+                    "title": "Enterprise Growth",
+                    "desc": "Strategic consulting to accelerate your digital transition."
+                },
+                {
+                    "title": "Cyber Security",
+                    "desc": "Protecting digital assets with advanced security protocols."
+                }
+            ]
+        },
+        "whyUs": {
+            "badge": "Why Partner With Us",
+            "title": "The Standard for Technical",
+            "title_accent": "Innovation & Trust",
+            "description": "We redefine the digital partnership by focusing on long-term scalability and uncompromising quality in every line of code we ship.",
+            "reasons": [
+                {
+                    "title": "Engineering Excellence",
+                    "desc": "Our engineers are architects of performance, delivering clean, optimized, and scalable code."
+                },
+                {
+                    "title": "Security by Design",
+                    "desc": "We prioritize your data integrity with robust encryption and enterprise-level protection."
+                },
+                {
+                    "title": "Elite Talent Stack",
+                    "desc": "Work with top-tier product specialists dedicated to pushing digital boundaries."
+                },
+                {
+                    "title": "Operational Support",
+                    "desc": "24/7 mission-critical assistance to ensure your systems remain resilient and performant."
+                }
+            ]
+        },
+        "testimonials": {
+            "badge": "Social Proof",
+            "title": "Trusted by",
+            "title_accent": "Industry Leaders",
+            "items": [
+                {
+                    "content": "NusaTech is a rarity in the industry. They don't just write code; they architect solutions that drive real business value. Their attention to detail in the architecture phase saved us months of development time.",
+                    "author": "Sarah Chen",
+                    "position": "VP of Engineering, GlobalStream",
+                    "avatar": "https://i.pravatar.cc/150?u=sarah"
+                },
+                {
+                    "content": "The level of professionalism and technical depth NusaTech brought to our fintech platform was beyond expectations. They are our go-to partner for mission-critical digital scaling.",
+                    "author": "Marcus Thorne",
+                    "position": "CTO, FinFlow Solutions",
+                    "avatar": "https://i.pravatar.cc/150?u=marcus"
+                },
+                {
+                    "content": "Working with their design team felt like working with a high-end creative agency. The final product wasn't just functional—it was a masterpiece of user-centric design.",
+                    "author": "Elena Rodriguez",
+                    "position": "Product Director, Horizon Labs",
+                    "avatar": "https://i.pravatar.cc/150?u=elena"
+                }
+            ]
+        },
+        "techstack": {
+            "badge": "Our Core Stack",
+            "title": "Architected with the",
+            "title_accent": "Best Technology"
+        },
+        "faq": {
+            "title": "Common Questions",
+            "items": [
+                {
+                    "q": "How long does a typical project take?",
+                    "a": "A standard MVP (Minimum Viable Product) usually takes 6-10 weeks. Enterprise-scale solutions range from 3-6 months."
+                },
+                {
+                    "q": "Do you provide post-launch maintenance?",
+                    "a": "Yes, we offer ongoing maintenance and support packages to ensure your application remains secure."
+                },
+                {
+                    "q": "Can you work with existing codebases?",
+                    "a": "Absolutely. We conduct deep code audits before starting to ensure we understand your current architecture."
+                },
+                {
+                    "q": "How do you handle project communication?",
+                    "a": "We use Slack for daily communication and Jira for project tracking. You'll have real-time staging access."
+                }
+            ]
+        },
+        "cta": {
+            "badge": "Ready to Transform?",
+            "title": "Let’s Build the Future Together",
+            "description": "Have a visionary project in mind? Our team of innovators is ready to turn your concept into a digital reality.",
+            "stats_label": "100+ projects delivered successfully.",
+            "form": {
+                "name": "Full Name",
+                "name_placeholder": "Enter your name",
+                "message": "Project Details",
+                "message_placeholder": "Tell us about your project...",
+                "submit": "Send Proposal"
+            },
+            "success_title": "Message Sent!",
+            "success_desc": "We'll get back to you within 24 hours."
+        },
+        "footer": {
+            "description": "Architecting premium digital experiences through intentional strategy and high-caliber engineering.",
+            "rights": "All rights reserved.",
+            "sections": {
+                "platform": "Platform",
+                "resources": "Resources",
+                "connect": "Connect"
+            },
+            "links": {
+                "platform": [
+                    "Technology Hub",
+                    "Cloud Infrastructure",
+                    "Global Solutions",
+                    "Developer API"
+                ],
+                "resources": [
+                    "Case Studies",
+                    "Technical Blog",
+                    "White Papers",
+                    "Consultation"
+                ]
+            }
+        }
+    },
+    "id": {
+        "navbar": {
+            "home": "Beranda",
+            "about": "Tentang",
+            "services": "Layanan",
+            "portfolio": "Portofolio",
+            "whyUs": "Keunggulan",
+            "contact": "Mulai Proyek",
+            "available": "Tersedia untuk Proyek"
+        },
+        "hero": {
+            "badge": "Mendefinisikan Ulang Ekosistem Digital",
+            "title_1": "Membangun",
+            "title_accent": "Pengalaman",
+            "title_2": "Digital Transformatif",
+            "description": "Kami adalah agensi teknologi butik yang berspesialisasi dalam membangun aplikasi berkinerja tinggi yang menjembatani intuisi manusia dan keunggulan teknis.",
+            "cta_primary": "Mulai Kolaborasi",
+            "cta_secondary": "Lihat Portofolio",
+            "clients_trust": "Dipercaya oleh Inovator Industri"
+        },
+        "logowall": {
+            "title": "Memberdayakan Inovator Terkemuka di Dunia"
+        },
+        "about": {
+            "badge": "Narasi Kami",
+            "title": "Menjembatani Visi dan Realitas Digital",
+            "description": "PT NusaTech Solusi Digital lebih dari sekadar penyedia teknologi. Kami adalah mitra strategis yang berkomitmen untuk membangun pengalaman digital kaliber tinggi yang memberdayakan bisnis untuk memimpin di pasar yang berkembang pesat.",
+            "points": [
+                "Desain Arsitektur Terukur",
+                "Filosofi UI/UX Berpusat pada Manusia",
+                "Integrasi Keamanan Enterprise"
+            ]
+        },
+        "stats": {
+            "projects": "Proyek Berhasil",
+            "clients": "Klien Global",
+            "engineers": "Engineer Ahli",
+            "experience": "Tahun Inovasi Teknologi"
+        },
+        "portfolio": {
+            "badge": "Karya Terpilih",
+            "title": "Menciptakan Mahakarya",
+            "title_accent": "Digital",
+            "description": "Jelajahi kolaborasi terbaru kami di mana strategi bertemu dengan teknik kelas dunia.",
+            "cta": "Lihat Semua Proyek",
+            "case_study": "Lihat Studi Kasus",
+            "projects": [
+                {
+                    "title": "Vortex - Revolusi Fintech",
+                    "desc": "Pengalaman perbankan digital berkinerja tinggi dengan analitik canggih dan protokol transaksi yang mulus."
+                },
+                {
+                    "title": "Aurum - E-Commerce Mewah",
+                    "desc": "Etalase digital imersif untuk fashion kelas atas, berfokus pada estetika minimalis dan kinerja cepat."
+                },
+                {
+                    "title": "Nexus - SaaS Perusahaan",
+                    "desc": "Mesin analitik real-time untuk manajemen sumber daya tingkat perusahaan dan transparansi operasional."
+                }
+            ]
+        },
+        "process": {
+            "badge": "Metodologi Kami",
+            "title": "Membangun Kesuksesan melalui",
+            "title_accent": "Desain Terencana",
+            "steps": [
+                {
+                    "title": "Penemuan & Strategi",
+                    "desc": "Kami mendalami tujuan bisnis Anda, kebutuhan pengguna, dan lanskap pasar untuk membangun roadmap produk yang kuat."
+                },
+                {
+                    "title": "Prototipe & Desain",
+                    "desc": "Desainer kami merancang antarmuka manusiawi yang menyeimbangkan estetika luar biasa dengan utilitas yang mulus."
+                },
+                {
+                    "title": "Pengembangan Agile",
+                    "desc": "Membangun aplikasi berkinerja tinggi dengan kode bersih yang dapat diskalakan dan protokol integrasi berkelanjutan."
+                },
+                {
+                    "title": "Peluncuran & Skala",
+                    "desc": "Meluncurkan solusi Anda ke dunia sambil memberikan dukungan operasional yang diperlukan untuk pertumbuhan jangka panjang."
+                }
+            ]
+        },
+        "services": {
+            "badge": "Layanan Kaliber Tinggi",
+            "title": "Spesialis dalam Skala",
+            "title_accent": "Digital Modern",
+            "items": [
+                {
+                    "title": "Sistem Web Kustom",
+                    "desc": "Membangun platform web skala tinggi menggunakan Next.js dan Microservices."
+                },
+                {
+                    "title": "Aplikasi Mobile Native",
+                    "desc": "Pengalaman iOS dan Android berkinerja tinggi yang dibangun dengan React Native."
+                },
+                {
+                    "title": "Strategi UI/UX",
+                    "desc": "Sistem desain berbasis data yang berfokus pada retensi dan konversi pengguna."
+                },
+                {
+                    "title": "DevOps & Cloud",
+                    "desc": "Infrastruktur cloud yang kokoh di AWS untuk skala global yang mulus."
+                },
+                {
+                    "title": "Pertumbuhan Bisnis",
+                    "desc": "Konsultasi strategis untuk mempercepat transisi digital Anda."
+                },
+                {
+                    "title": "Keamanan Siber",
+                    "desc": "Melindungi aset digital dengan protokol keamanan canggih."
+                }
+            ]
+        },
+        "whyUs": {
+            "badge": "Mengapa Bermitra Dengan Kami",
+            "title": "Standar untuk Inovasi",
+            "title_accent": "Teknis & Kepercayaan",
+            "description": "Kami mendefinisikan ulang kemitraan digital dengan berfokus pada skalabilitas jangka panjang dan kualitas tanpa kompromi dalam setiap baris kode yang kami kirimkan.",
+            "reasons": [
+                {
+                    "title": "Keunggulan Teknik",
+                    "desc": "Engineer kami adalah arsitek kinerja, menghadirkan kode yang bersih, optimal, dan terukur."
+                },
+                {
+                    "title": "Keamanan Terintegrasi",
+                    "desc": "Kami memprioritaskan integritas data Anda dengan enkripsi kuat dan perlindungan tingkat enterprise."
+                },
+                {
+                    "title": "Stack Bakat Elit",
+                    "desc": "Bekerja dengan spesialis produk tingkat atas yang didedikasikan untuk mendorong batas digital."
+                },
+                {
+                    "title": "Dukungan Operasional",
+                    "desc": "Bantuan kritis 24/7 untuk memastikan sistem Anda tetap tangguh dan berkinerja baik."
+                }
+            ]
+        },
+        "testimonials": {
+            "badge": "Bukti Sosial",
+            "title": "Dipercaya oleh",
+            "title_accent": "Pemimpin Industri",
+            "items": [
+                {
+                    "content": "NusaTech adalah kelangkaan dalam industri. Mereka tidak hanya menulis kode; mereka membangun solusi yang mendorong nilai bisnis nyata. Perhatian mereka pada detail pada fase arsitektur menghemat waktu pengembangan kami selama berbulanbulan.",
+                    "author": "Sarah Chen",
+                    "position": "VP Engineering, GlobalStream",
+                    "avatar": "https://i.pravatar.cc/150?u=sarah"
+                },
+                {
+                    "content": "Tingkat profesionalisme dan kedalaman teknis yang dibawa NusaTech ke platform fintech kami melampaui ekspektasi. Mereka adalah mitra kami untuk skalabilitas digital mission-critical.",
+                    "author": "Marcus Thorne",
+                    "position": "CTO, FinFlow Solutions",
+                    "avatar": "https://i.pravatar.cc/150?u=marcus"
+                },
+                {
+                    "content": "Bekerja dengan tim desain mereka terasa seperti bekerja dengan agensi kreatif kelas atas. Produk akhir tidak hanya fungsional—itu adalah mahakarya desain yang berpusat pada pengguna.",
+                    "author": "Elena Rodriguez",
+                    "position": "Direktur Produk, Horizon Labs",
+                    "avatar": "https://i.pravatar.cc/150?u=elena"
+                }
+            ]
+        },
+        "techstack": {
+            "badge": "Stack Inti Kami",
+            "title": "Arsitektur dengan",
+            "title_accent": "Teknologi Terbaik"
+        },
+        "faq": {
+            "title": "Pertanyaan Umum",
+            "items": [
+                {
+                    "q": "Berapa lama waktu pengerjaan proyek?",
+                    "a": "MVP (Minimum Viable Product) standar biasanya memakan waktu 6-10 minggu. Solusi skala enterprise berkisar antara 3-6 bulan."
+                },
+                {
+                    "q": "Apakah Anda menyediakan maintenance pasca-peluncuran?",
+                    "a": "Ya, kami menawarkan paket pemeliharaan dan dukungan berkelanjutan untuk memastikan aplikasi Anda tetap aman dan optimal."
+                },
+                {
+                    "q": "Bisakah Anda bekerja dengan codebase yang sudah ada?",
+                    "a": "Tentu saja. Kami melakukan audit kode mendalam sebelum memulai untuk memastikan kami memahami arsitektur Anda saat ini."
+                },
+                {
+                    "q": "Bagaimana Anda menangani komunikasi proyek?",
+                    "a": "Kami menggunakan Slack untuk komunikasi harian dan Jira untuk pelacakan proyek. Anda akan memiliki akses staging real-time."
+                }
+            ]
+        },
+        "cta": {
+            "badge": "Siap Bertransformasi?",
+            "title": "Mari Bangun Masa Depan Bersama",
+            "description": "Punya proyek visioner? Tim inovator kami siap mengubah konsep Anda menjadi realitas digital.",
+            "stats_label": "100+ proyek berhasil dikirimkan.",
+            "form": {
+                "name": "Nama Lengkap",
+                "name_placeholder": "Masukkan nama Anda",
+                "message": "Detail Proyek",
+                "message_placeholder": "Ceritakan tentang proyek Anda...",
+                "submit": "Kirim Proposal"
+            },
+            "success_title": "Pesan Terkirim!",
+            "success_desc": "Kami akan menghubungi Anda dalam 24 jam."
+        },
+        "footer": {
+            "description": "Membangun pengalaman digital premium melalui strategi terencana dan pengembangan kaliber tinggi.",
+            "rights": "Seluruh hak cipta dilindungi.",
+            "sections": {
+                "platform": "Platform",
+                "resources": "Sumber Daya",
+                "connect": "Hubungi Kami"
+            },
+            "links": {
+                "platform": [
+                    "Pusat Teknologi",
+                    "Infrastruktur Cloud",
+                    "Solusi Global",
+                    "API Pengembang"
+                ],
+                "resources": [
+                    "Studi Kasus",
+                    "Blog Teknis",
+                    "White Papers",
+                    "Konsultasi"
+                ]
+            }
+        }
+    }
+}
